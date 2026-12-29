@@ -1,8 +1,8 @@
-# NightGuildBot website
+# NightGuild website
 
-Redesigned static website built with Astro. Astro generates HTML, CSS and JavaScript at build time; no Node.js server is needed in production.
+The NightGuild website is built with Astro and deployed as a static site through GitHub Pages.
 
-## Development
+## Local development
 
 ```bash
 npm install
@@ -11,6 +11,13 @@ npm run build
 npm run preview
 ```
 
-The static site is generated in `dist/`. GitHub Actions builds and deploys that directory to GitHub Pages. Set **Settings → Pages → Build and deployment → Source** to **GitHub Actions**.
+The production website is generated in `dist/`. The GitHub Actions workflow builds the Astro project and deploys `dist/` rather than the repository source.
 
-The original `/docs/*.html`, `/terms.html` and `/privacy.html` routes are retained. The existing logo is reused. Before launch, replace the placeholder Discord invite URL and verify command details, privacy and terms against the live service.
+## Project structure
+
+- `src/pages/` — public website pages and documentation routes
+- `src/layouts/` — shared site shell, navigation and footer
+- `public/assets/` — static styles, scripts and the NightGuild logo
+- `.github/workflows/main.yml` — GitHub Pages build and deployment
+
+The website is informational. The dashboard route is a coming-soon placeholder; it does not currently authenticate with Discord or manage a live server. Documentation should be checked against the running bot before relying on exact command availability or configuration details.
