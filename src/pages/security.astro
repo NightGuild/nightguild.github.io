@@ -1,0 +1,14 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+---
+<SiteLayout active="security" title="Security & moderation — NightGuild" description="Learn about NightGuild's moderation and server protection direction.">
+<section class="page-hero container"><div class="eyebrow"><span class="eyebrow-pulse"></span> SAFER COMMUNITIES</div><h1>Tools for a more<br/><span class="gradient-text">thoughtful server.</span></h1><p>Good community experiences need more than fun features. NightGuild's security and moderation systems are designed to help staff understand activity and manage their spaces.</p><div class="page-hero-meta"><span>MODERATION</span><i></i><span>SERVER CONTROLS</span><i></i><span>ACCOUNTABILITY</span></div></section>
+<section class="section container security-layout"><div class="security-intro"><div class="section-kicker">BUILT FOR STAFF CLARITY</div><h2>Protection should be<br/><span class="muted-gradient">understandable.</span></h2><p>Security features are intended to be configurable and visible to authorized staff. Exact availability depends on the bot version and the server's configuration.</p></div><div class="security-list">
+<article><span class="security-symbol">⌑</span><div><h3>Moderation workflows</h3><p>Staff-facing tools for managing incidents and keeping moderation actions organized.</p></div><span class="security-index">01</span></article>
+<article><span class="security-symbol">◎</span><div><h3>Audit-minded logging</h3><p>Clear records help authorized staff review important events and understand what changed.</p></div><span class="security-index">02</span></article>
+<article><span class="security-symbol">◈</span><div><h3>Configurable protection</h3><p>Security systems should be enabled and configured deliberately, with access limited to trusted staff.</p></div><span class="security-index">03</span></article>
+<article><span class="security-symbol">◇</span><div><h3>Human oversight</h3><p>Automation should support moderators, not replace good judgment or transparent server rules.</p></div><span class="security-index">04</span></article>
+</div></section>
+<section class="notice-band"><div class="container notice-inner"><span class="notice-icon">i</span><div><b>Feature availability note</b><p>This page describes the project's security direction, not a guarantee that every listed workflow is enabled on every deployment. Check the live bot and its administrator documentation for current controls.</p></div></div></section>
+<section class="section container"><div class="section-heading"><h2>Set up with care.</h2><p>Server owners should review bot permissions, staff access and logging destinations before enabling moderation or security features.</p></div><a class="button button-primary" href="/docs/getting-started.html">Read the setup guide <span>↗</span></a></section>
+</SiteLayout>
