@@ -1,66 +1,42 @@
 ---
 import SiteLayout from '../layouts/SiteLayout.astro';
-const features=[
-  {number:'01',title:'Guilds',description:'Bring people together around a shared name, identity and goals.',href:'/docs/guilds.html',label:'BUILD TOGETHER'},
-  {number:'02',title:'Progression',description:'Earn, unlock and improve with a connected personal and guild economy.',href:'/docs/economy.html',label:'KEEP GROWING'},
-  {number:'03',title:'Fishing',description:'Discover new catches, chase rarities and fill out your Fishdex.',href:'/docs/fishing.html',label:'FIND SOMETHING RARE'},
-  {number:'04',title:'Games & more',description:'Give the chat something to do, from collecting to friendly competition.',href:'/docs/owo.html',label:'PLAY YOUR WAY'}
+const highlights = [
+  { icon: '✳', number: '01', title: 'Build together', text: 'Create a guild, bring members together and work toward shared milestones.', tag: 'GUILDS' },
+  { icon: '↗', number: '02', title: 'Keep progressing', text: 'Give everyday activity a sense of momentum through levels, rewards and goals.', tag: 'PROGRESSION' },
+  { icon: '⌁', number: '03', title: 'Find the rare ones', text: 'Cast a line, discover new catches and build a collection worth showing off.', tag: 'COLLECTIONS' }
 ];
 ---
-<SiteLayout title="NightGuild — Discord, with more to do" description="Guilds, progression, fishing and games for your Discord community.">
+<SiteLayout active="home" title="NightGuild — Build a better community experience" description="A community bot built around progression, guilds, collecting, fishing and shared moments.">
   <section class="hero container">
-    <div class="hero-copy">
-      <p class="eyebrow"><span class="eyebrow-dot"></span> A COMMUNITY BOT THAT FEELS LIKE MORE</p>
-      <h1>Your server.<br /><span>A little more alive.</span></h1>
-      <p class="hero-description">NightGuild gives your Discord community its own things to build, discover and enjoy together. No clutter. Just more reasons to hang out.</p>
-      <div class="hero-actions">
-        <a class="button button-primary" href="/docs/getting-started.html">Get started <span>↗</span></a>
-        <a class="text-link" href="/docs/index.html">Explore the docs <span>→</span></a>
-      </div>
-      <div class="hero-note"><span class="note-line"></span> GUILDS · PROGRESSION · FISHING · COMMUNITY</div>
+    <div class="hero-copy"><div class="eyebrow"><span class="eyebrow-pulse"></span> A COMMUNITY EXPERIENCE, REIMAGINED</div>
+      <h1>Your server has<br />a <span class="gradient-text">world to explore.</span></h1>
+      <p class="hero-lede">NightGuild brings progression, guilds, collecting and community activities together in one evolving Discord bot.</p>
+      <div class="hero-actions"><a class="button button-primary" href="/docs/getting-started.html">Explore NightGuild <span>↗</span></a><a class="button button-quiet" href="/features.html">Discover features <span>→</span></a></div>
+      <div class="hero-proof"><span class="proof-avatars"><i>N</i><i>G</i><i>+</i></span><span>Made for communities that like to grow together.</span></div>
     </div>
-    <div class="hero-card-wrap" aria-label="NightGuild guild preview">
-      <div class="hero-card">
-        <div class="hero-card-top"><span class="tiny-brand"><span>N</span> NIGHTGUILD</span><span class="online"><i></i> COMMUNITY PREVIEW</span></div>
-        <div class="guild-symbol">✳</div>
-        <p class="card-overline">YOUR GUILD</p>
-        <h2>The Night Crew</h2>
-        <p class="guild-caption">A place to build something together.</p>
-        <div class="guild-divider"></div>
-        <div class="guild-metrics">
-          <div><strong>08</strong><span>LEVEL</span></div>
-          <div><strong>2,450</strong><span>SHARED XP</span></div>
-          <div><strong>06</strong><span>MEMBERS</span></div>
+    <div class="hero-visual" aria-label="Illustrative NightGuild guild dashboard preview"><div class="visual-orbit orbit-one"></div><div class="visual-orbit orbit-two"></div><div class="visual-glow"></div>
+      <div class="preview-window"><div class="preview-top"><div class="window-dots"><i></i><i></i><i></i></div><span>NIGHTGUILD / GUILD OVERVIEW</span><span class="preview-live"><i></i> PREVIEW</span></div>
+        <div class="preview-body"><div class="preview-guild-icon">✳</div><div class="preview-title-row"><div><small>YOUR COMMUNITY</small><h2>The Night Crew</h2><p>A place to build something together.</p></div><span class="level-pill">LVL 08</span></div>
+          <div class="preview-stats"><div><strong>2,450</strong><small>SHARED XP</small></div><div><strong>06</strong><small>MEMBERS</small></div><div><strong>12</strong><small>ACHIEVEMENTS</small></div></div>
+          <div class="preview-progress-head"><span>NEXT GUILD MILESTONE</span><b>72%</b></div><div class="progress-track"><span></span></div>
+          <div class="preview-activity"><span class="activity-icon blue">✦</span><div><b>New milestone unlocked</b><small>The crew is making progress.</small></div><span class="activity-time">JUST NOW</span></div>
+          <div class="preview-activity"><span class="activity-icon purple">⌁</span><div><b>A rare catch discovered</b><small>Your collection keeps growing.</small></div><span class="activity-time">2M AGO</span></div>
         </div>
-        <div class="guild-progress-label"><span>NEXT MILESTONE</span><span>72%</span></div>
-        <div class="guild-progress"><span></span></div>
-      </div>
-      <div class="floating-caption"><span>✦</span> MADE TO PLAY TOGETHER</div>
-    </div>
+      </div><div class="floating-chip chip-top"><span>✦</span> SHARED PROGRESSION</div><div class="floating-chip chip-bottom"><span class="chip-dot"></span> BUILT TOGETHER</div>
+    </div><div class="hero-scroll"><span></span> SCROLL TO EXPLORE</div>
   </section>
-
-  <section class="feature-section" id="features">
-    <div class="container">
-      <div class="section-heading">
-        <div><p class="eyebrow">A FEW WAYS TO MAKE IT YOURS</p><h2>More than a list<br />of commands.</h2></div>
-        <p>Each part of NightGuild adds something to your community. Use what you like, make it your own, and let it grow from there.</p>
-      </div>
-      <div class="feature-list">
-        {features.map((feature)=><a class="feature-row" href={feature.href}>
-          <span class="feature-number">{feature.number}</span>
-          <div class="feature-main"><span class="feature-label">{feature.label}</span><h3>{feature.title}</h3></div>
-          <p>{feature.description}</p>
-          <span class="feature-arrow">↗</span>
-        </a>)}
-      </div>
-    </div>
+  <section class="ticker" aria-label="NightGuild feature areas"><div class="ticker-track"><span>GUILDS</span><i>✳</i><span>PROGRESSION</span><i>✳</i><span>FISHING</span><i>✳</i><span>COLLECTIONS</span><i>✳</i><span>COMMUNITY</span><i>✳</i><span>GUILDS</span><i>✳</i><span>PROGRESSION</span><i>✳</i><span>FISHING</span><i>✳</i><span>COLLECTIONS</span><i>✳</i><span>COMMUNITY</span></div></section>
+  <section class="section container intro-section" id="features"><div class="section-kicker">01 / THE NIGHTGUILD EXPERIENCE</div>
+    <div class="section-heading"><h2>Not just another<br /><span class="muted-gradient">command list.</span></h2><p>Give your members something to return to. NightGuild connects small moments of activity to bigger goals, shared stories and long-term progress.</p></div>
+    <div class="highlight-grid">{highlights.map((item) => <article class="highlight-card"><div class="highlight-top"><span class="highlight-icon">{item.icon}</span><span>{item.tag}</span></div><small>{item.number} / 03</small><h3>{item.title}</h3><p>{item.text}</p><a href="/features.html">Explore this feature <span>↗</span></a></article>)}</div>
   </section>
-
-  <section class="closing-section">
-    <div class="container closing-inner">
-      <div><p class="eyebrow">READY WHEN YOU ARE</p><h2>Make room for<br /><span>something new.</span></h2><p>Start with the guide, explore the features and see what fits your community.</p></div>
-      <div class="closing-actions"><a class="button button-primary" href="/docs/getting-started.html">Read the getting started guide <span>↗</span></a><a class="text-link" href="/docs/index.html">Browse documentation <span>→</span></a></div>
-      <span class="closing-mark" aria-hidden="true">N</span>
-    </div>
-  </section>
+  <section class="wide-feature"><div class="container wide-feature-inner"><div class="wide-copy"><div class="section-kicker">02 / ONE CONNECTED WORLD</div><h2>Personal goals.<br /><span class="gradient-text">Shared victories.</span></h2><p>Build your own progress while helping your guild move forward. From everyday activity to bigger milestones, NightGuild is designed to make community participation feel meaningful.</p><a class="text-link" href="/features.html">See how it all connects <span>→</span></a></div>
+    <div class="progress-board"><div class="board-heading"><span>✳ &nbsp; THE NIGHT CREW</span><span class="board-status">GUILD OVERVIEW</span></div><div class="board-main"><div class="board-emblem">N</div><div><small>SHARED JOURNEY</small><h3>Every action adds up.</h3><p>Small steps. Bigger milestones.</p></div></div><div class="board-row"><span>Guild progression</span><b>Level 08</b></div><div class="board-meter"><i></i></div><div class="board-row"><span>Community activity</span><b>Growing together</b></div><div class="board-meter second"><i></i></div><div class="board-foot"><span>✦</span> YOUR NEXT CHAPTER STARTS HERE</div></div>
+  </div></section>
+  <section class="section container values-section"><div class="section-kicker">03 / BUILT WITH INTENTION</div><div class="values-grid"><div><h2>More depth.<br /><span class="muted-gradient">Less noise.</span></h2></div>
+    <div class="value-item"><span>01</span><div><h3>Made to feel connected</h3><p>Features are designed to complement one another instead of feeling like unrelated add-ons.</p></div></div>
+    <div class="value-item"><span>02</span><div><h3>Room to keep evolving</h3><p>NightGuild is an actively developed project, with systems that can grow alongside the community.</p></div></div>
+    <div class="value-item"><span>03</span><div><h3>Clear about what is live</h3><p>Documentation is kept cautious where commands, availability or configuration may still change.</p></div></div>
+  </div></section>
+  <section class="closing-banner"><div class="container closing-inner"><div><div class="section-kicker">YOUR NEXT STEP</div><h2>Curious what’s<br /><span class="gradient-text">inside?</span></h2><p>Take a closer look at the feature set and browse the guides.</p></div><div class="closing-links"><a class="button button-primary" href="/features.html">Explore the features <span>↗</span></a><a class="button button-outline" href="/docs/index.html">Read documentation <span>→</span></a></div><div class="closing-watermark">N</div></div></section>
 </SiteLayout>
